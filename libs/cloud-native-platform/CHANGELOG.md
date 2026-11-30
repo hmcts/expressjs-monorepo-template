@@ -1,5 +1,13 @@
 # @hmcts-cft/cloud-native-platform
 
+## [2.3.2](https://github.com/hmcts/expressjs-monorepo-template/compare/cloud-native-platform-v2.3.1...cloud-native-platform-v2.3.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency applicationinsights to v3.17.1 ([#817](https://github.com/hmcts/expressjs-monorepo-template/issues/817)) ([0ff3352](https://github.com/hmcts/expressjs-monorepo-template/commit/0ff3352252aeb6dc16b3a059f44a1df0b7c7fd76))
+* **deps:** update dependency js-yaml to v5 ([#788](https://github.com/hmcts/expressjs-monorepo-template/issues/788)) ([20823cf](https://github.com/hmcts/expressjs-monorepo-template/commit/20823cf731e9d2ea386a5a83c6166024c5e607d0))
+
 ## [2.3.1](https://github.com/hmcts/expressjs-monorepo-template/compare/cloud-native-platform-v2.3.0...cloud-native-platform-v2.3.1) (2026-09-08)
 
 
